@@ -1,0 +1,7 @@
+<resources>
+    <color name="coffee_dark">#2C1A12</color>
+    <color name="coffee_primary">#4E342E</color>
+    <color name="coffee_accent">#C88A55</color>
+    <color name="coffee_cream">#FAF5F0</color>
+    <color name="nav_inactive">#BDB0A4</color>
+</resources>
